@@ -1,0 +1,10 @@
+name: ara5124
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Indie Games Curator — indie games curator with annotated selection, criteria, personal rankings and local recommendations (ARA 5124, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5124:
+    main: src/main.cr
